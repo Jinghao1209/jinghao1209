@@ -1,10 +1,12 @@
 ## (●っゝω・)っ～☆HELLO☆
 I'm a developer who loves to create things and also love to play chess & go, but not very well.
 
+<!--
 - 📚 I'm a student currently studying at XMUM
+-->
 - 💬 Ask me about anything [here](https://github.com/Jinghao1209/Jinghao1209/issues)
 
-| <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jinghao1209" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jinghao1209&layout=compact" alt="jinghao's github stats" /> |
+| <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jinghao1209" /> | <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jinghao1209&layout=compact" alt="jinghao's github stats" /> |
 | ------------- | ------------- |
 
 ### 🛠️ Languages and Tools:
